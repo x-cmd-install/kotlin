@@ -14,14 +14,14 @@ x install kotlin
 
 ## Code insight
 
-Total: **3,493,007** lines of code across **76523** files in the top 5 languages.
+Total: **3,508,625** lines of code across **76665** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Kotlin | 2,724,418 | 548,457 | 597,943 | 71059 |
-| Java | 495,101 | 70,179 | 95,082 | 4278 |
-| Swift | 59,621 | 1,085 | 3,725 | 420 |
-| Json | 58,500 | 0 | 0 | 175 |
+| Kotlin | 2,732,727 | 549,948 | 599,555 | 71200 |
+| Java | 496,307 | 70,159 | 95,316 | 4277 |
+| Json | 64,508 | 0 | 0 | 177 |
+| Swift | 59,640 | 1,085 | 3,728 | 420 |
 | CHeader | 33,979 | 28,098 | 11,686 | 591 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.5.0-RC2` (2026-10-08)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-28
 - **Assets in release**: 31
 
 ## Popularity
 
-- **Stars**: 53,707 · **Forks**: 6,477 · **Open issues**: 0 · **Contributors**: 872
+- **Stars**: 53,730 · **Forks**: 6,484 · **Open issues**: 0 · **Contributors**: 875
 
 ## Totals (cumulative)
 
-- **Releases**: 309 · **Merged PRs**: 5694 · **Open PRs**: 541 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 147679
+- **Releases**: 309 · **Merged PRs**: 5766 · **Open PRs**: 532 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 147922
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-27 | 2 | 562 | 214 | 0 | 0 | 1467 |
-| last60d | 2026-09-27 | 5 | 1267 | 280 | 0 | 0 | 3362 |
-| 90d | 2026-08-28 | 8 | 1807 | 321 | 0 | 0 | 4633 |
-| last180d | 2026-05-30 | 16 | 3214 | 397 | 0 | 0 | 8944 |
-| 360d | 2025-12-01 | 35 | 3604 | 427 | 0 | 0 | 15152 |
-| last720d | 2024-12-06 | 67 | 3626 | 457 | 0 | 0 | 27072 |
+| 30d | 2026-10-30 | 2 | 540 | 191 | 0 | 0 | 1336 |
+| last60d | 2026-09-30 | 5 | 1223 | 262 | 0 | 0 | 3183 |
+| 90d | 2026-08-31 | 8 | 1845 | 311 | 0 | 0 | 4622 |
+| last180d | 2026-06-02 | 16 | 3275 | 387 | 0 | 0 | 8964 |
+| 360d | 2025-12-04 | 34 | 3677 | 417 | 0 | 0 | 15206 |
+| last720d | 2024-12-09 | 67 | 3701 | 447 | 0 | 0 | 27280 |
 
 ## Release assets
 
@@ -101,22 +101,6 @@ Lowest-scoring checks:
 | [kotlin-native-prebuilt-windows-x86_64-2.4.21.zip.sha256](https://github.com/JetBrains/kotlin/releases/download/v2.4.21/kotlin-native-prebuilt-windows-x86_64-2.4.21.zip.sha256) | 64 B | `native/win/x64` |
 | [maven-2.4.21-sha256.txt](https://github.com/JetBrains/kotlin/releases/download/v2.4.21/maven-2.4.21-sha256.txt) | 184.7 KiB | `other` |
 
-## Distribution status
-
-Reported by **65** distros on [repology.org](https://repology.org/project/kotlin). **18** are ✅ on the latest upstream release, **42** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.3.31` | ⚠️ outdated |
-| Debian 14 | `1.3.31` | ⚠️ outdated |
-| Debian 13 | `1.3.31` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.3.31` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.3.31` | ⚠️ outdated |
-| Arch | `2.4.21` | ✅ latest |
-| Homebrew | `2.4.21` | ✅ latest |
-| Nix unstable | `2.4.21` | ✅ latest |
-| Void | `2.1.10` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for kotlin lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kotlin` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -126,4 +110,4 @@ Install metadata for kotlin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261126.yml` · 2026-11-26T07:30:56Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T06:20:27Z._
