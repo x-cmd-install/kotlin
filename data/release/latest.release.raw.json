@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 133121,
       "digest": "sha256:93df7031dcbe9f4b8b2e92b9df8aae6c75f7f41d6d13006e96f531353c62a244",
-      "download_count": 89,
+      "download_count": 96,
       "created_at": "2026-12-02T09:59:16Z",
       "updated_at": "2026-12-02T09:59:16Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-2.5.0.spdx.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 91490731,
       "digest": "sha256:eed3e0c994d7588d27f74e80c5623a97118006d78ed2c5bb756af97903815a27",
-      "download_count": 20844,
+      "download_count": 26697,
       "created_at": "2026-12-02T09:59:09Z",
       "updated_at": "2026-12-02T09:59:14Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-2.5.0.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:ce97f7c91de6d3015824ec1024a002eceef45decf7a8aa00d5cc3b8ccdca7b45",
-      "download_count": 2070,
+      "download_count": 2657,
       "created_at": "2026-12-02T09:59:15Z",
       "updated_at": "2026-12-02T09:59:15Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-2.5.0.zip.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 59197151,
       "digest": "sha256:16f389272d6bfd2a02dde9b2f5b99048de8a55ffa03877accb45ec46fba15b81",
-      "download_count": 57,
+      "download_count": 85,
       "created_at": "2026-12-02T09:59:16Z",
       "updated_at": "2026-12-02T09:59:20Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-embeddable-2.5.0.jar"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 16030,
       "digest": "sha256:35d92cd0431a9b2b9dde6bc192578bc2f6755bf93959316d5ba3ec0d04c21c80",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-12-02T10:00:10Z",
       "updated_at": "2026-12-02T10:00:11Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-graalvm-native-image-linux-x86_64-2.5.0.spdx.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 99777288,
       "digest": "sha256:ff0bcccc659b6dfd1ad7a8c9cef875271ebd1480c6a29b734cd5000e274b480d",
-      "download_count": 146,
+      "download_count": 163,
       "created_at": "2026-12-02T10:00:03Z",
       "updated_at": "2026-12-02T10:00:09Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-graalvm-native-image-linux-x86_64-2.5.0.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:002c08fce0e8d8d8adcb54b6834a3c1aa70862191ebcfef9c6b069a631ae7ab0",
-      "download_count": 219,
+      "download_count": 220,
       "created_at": "2026-12-02T10:00:09Z",
       "updated_at": "2026-12-02T10:00:10Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-graalvm-native-image-linux-x86_64-2.5.0.tar.gz.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 100153236,
       "digest": "sha256:551cbc0aeb301e6028df703ad278678cd75d7c64eaace7465f2361dac820bee1",
-      "download_count": 27,
+      "download_count": 31,
       "created_at": "2026-12-02T10:00:11Z",
       "updated_at": "2026-12-02T10:00:16Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-graalvm-native-image-macos-aarch64-2.5.0.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 99873093,
       "digest": "sha256:71c27a707ee6b4ddf5aece9275b7817512bc0e84f18433dce9dbd2739b173c54",
-      "download_count": 74,
+      "download_count": 100,
       "created_at": "2026-12-02T10:00:19Z",
       "updated_at": "2026-12-02T10:00:24Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-graalvm-native-image-windows-x86_64-2.5.0.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 29846752,
       "digest": "sha256:2817131f1ce7490a06c3e015b1b0e71eb7bcc3b7d7f31f3f59e6ceef27422630",
-      "download_count": 26,
+      "download_count": 34,
       "created_at": "2026-12-02T09:59:20Z",
       "updated_at": "2026-12-02T09:59:22Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-gradle-plugin-2.5.0.jar"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 221863291,
       "digest": "sha256:1f45603592211f0bd5c23d31f9846625de4bc16a68c7c50011e2e1a82782c253",
-      "download_count": 35,
+      "download_count": 38,
       "created_at": "2026-12-02T11:32:05Z",
       "updated_at": "2026-12-02T11:32:19Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-2.5.0-linux-x86_64.tar.gz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 291209946,
       "digest": "sha256:70c5e9fd067b3f687ab9f176842b353972cbd675945cf2ed4a1f298c21112d19",
-      "download_count": 21,
+      "download_count": 26,
       "created_at": "2026-12-02T11:32:19Z",
       "updated_at": "2026-12-02T11:32:44Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-2.5.0-macos-aarch64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 210207391,
       "digest": "sha256:d1634541e7ec7f11db597f89c63f5cd7ef06a530626a58c41536bc18a2dfc7af",
-      "download_count": 45,
+      "download_count": 60,
       "created_at": "2026-12-02T11:32:44Z",
       "updated_at": "2026-12-02T11:33:02Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-2.5.0-windows-x86_64.zip"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 221863291,
       "digest": "sha256:1f45603592211f0bd5c23d31f9846625de4bc16a68c7c50011e2e1a82782c253",
-      "download_count": 262,
+      "download_count": 347,
       "created_at": "2026-12-02T09:59:23Z",
       "updated_at": "2026-12-02T09:59:34Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-linux-x86_64-2.5.0.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:4afc6745c0198597965d87ae9d94af254b6eda378aa2fdba9db2d9b717c34e6d",
-      "download_count": 123,
+      "download_count": 143,
       "created_at": "2026-12-02T09:59:34Z",
       "updated_at": "2026-12-02T09:59:35Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-linux-x86_64-2.5.0.tar.gz.sha256"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 291209946,
       "digest": "sha256:70c5e9fd067b3f687ab9f176842b353972cbd675945cf2ed4a1f298c21112d19",
-      "download_count": 324,
+      "download_count": 385,
       "created_at": "2026-12-02T09:59:37Z",
       "updated_at": "2026-12-02T09:59:48Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-macos-aarch64-2.5.0.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:2563c0f2ba16567f295d47a52c1b8266e228ca60b7219dad85888046e9d9286b",
-      "download_count": 47,
+      "download_count": 62,
       "created_at": "2026-12-02T09:59:49Z",
       "updated_at": "2026-12-02T09:59:49Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-macos-aarch64-2.5.0.tar.gz.sha256"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 210207391,
       "digest": "sha256:d1634541e7ec7f11db597f89c63f5cd7ef06a530626a58c41536bc18a2dfc7af",
-      "download_count": 538,
+      "download_count": 567,
       "created_at": "2026-12-02T09:59:51Z",
       "updated_at": "2026-12-02T10:00:00Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-windows-x86_64-2.5.0.zip"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:2d8d82ee7697762c454de453a7ae1ced3a85cea0665bb1bc7e588721a973fd24",
-      "download_count": 359,
+      "download_count": 376,
       "created_at": "2026-12-02T10:00:01Z",
       "updated_at": "2026-12-02T10:00:01Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-windows-x86_64-2.5.0.zip.sha256"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 134651,
       "digest": "sha256:67d92687a9f76e7e6036d748771e590d9ab18440358a459bc6dca83ae81d48ba",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-12-02T09:56:40Z",
       "updated_at": "2026-12-02T09:56:41Z",
       "browser_download_url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/maven-2.5.0-sha256.txt"
