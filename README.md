@@ -14,11 +14,11 @@ x install kotlin
 
 ## Code insight
 
-Total: **3,598,445** lines of code across **79584** files in the top 5 languages.
+Total: **3,599,033** lines of code across **79599** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Kotlin | 2,788,490 | 563,895 | 612,197 | 73836 |
+| Kotlin | 2,789,078 | 564,069 | 612,514 | 73851 |
 | Java | 516,713 | 74,632 | 98,046 | 4519 |
 | Json | 74,458 | 0 | 0 | 190 |
 | Swift | 63,152 | 1,175 | 3,945 | 436 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 53,811 · **Forks**: 6,510 · **Open issues**: 0 · **Contributors**: 885
+- **Stars**: 53,816 · **Forks**: 6,515 · **Open issues**: 0 · **Contributors**: 885
 
 ## Totals (cumulative)
 
-- **Releases**: 310 · **Merged PRs**: 6252 · **Open PRs**: 569 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 149409
+- **Releases**: 310 · **Merged PRs**: 6254 · **Open PRs**: 568 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 149413
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 538 | 209 | 0 | 0 | 2137 |
-| last60d | 2026-10-20 | 4 | 1237 | 285 | 0 | 0 | 4321 |
-| 90d | 2026-09-20 | 7 | 1934 | 339 | 0 | 0 | 5813 |
-| last180d | 2026-06-22 | 16 | 3583 | 425 | 0 | 0 | 10151 |
-| 360d | 2025-12-24 | 33 | 4148 | 456 | 0 | 0 | 16632 |
-| last720d | 2024-12-29 | 67 | 4186 | 486 | 0 | 0 | 28368 |
+| 30d | 2026-11-20 | 2 | 518 | 207 | 0 | 0 | 1743 |
+| last60d | 2026-10-21 | 4 | 1219 | 283 | 0 | 0 | 3743 |
+| 90d | 2026-09-21 | 7 | 1913 | 338 | 0 | 0 | 5602 |
+| last180d | 2026-06-23 | 16 | 3560 | 423 | 0 | 0 | 9771 |
+| 360d | 2025-12-25 | 33 | 4149 | 455 | 0 | 0 | 16625 |
+| last720d | 2024-12-30 | 67 | 4188 | 485 | 0 | 0 | 28372 |
 
 ## Release assets
 
@@ -106,4 +106,4 @@ Install metadata for kotlin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:33:08Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:11:22Z._
