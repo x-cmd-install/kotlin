@@ -14,25 +14,25 @@ x install kotlin
 
 ## Code insight
 
-Total: **3,603,945** lines of code across **79711** files in the top 5 languages.
+Total: **3,601,601** lines of code across **79907** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Kotlin | 2,789,414 | 564,844 | 612,971 | 73962 |
-| Java | 517,088 | 74,637 | 98,119 | 4520 |
-| Json | 78,659 | 0 | 0 | 190 |
+| Kotlin | 2,784,517 | 566,682 | 613,330 | 74152 |
+| Java | 517,092 | 74,627 | 98,119 | 4518 |
+| Json | 81,150 | 0 | 0 | 198 |
 | Swift | 63,152 | 1,175 | 3,945 | 436 |
 | CHeader | 34,759 | 28,121 | 12,049 | 603 |
 
 ## OpenSSF Scorecard
 
-Overall score: **4.8 / 10**
+Overall score: **3.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 8/19 approved changesets -- score normalized to 4
+- **Pinned-Dependencies** (-1/10) — no dependencies found
+- **Code-Review** (4/10) — Found 10/22 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.5.0` (2026-12-02)
-- **Last commit**: 2026-12-21
+- **Latest**: `v2.5.20-Beta1` (2026-12-02)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 53,820 · **Forks**: 6,519 · **Open issues**: 0 · **Contributors**: 885
+- **Stars**: 53,831 · **Forks**: 6,531 · **Open issues**: 0 · **Contributors**: 886
 
 ## Totals (cumulative)
 
-- **Releases**: 310 · **Merged PRs**: 6277 · **Open PRs**: 576 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 149460
+- **Releases**: 311 · **Merged PRs**: 6302 · **Open PRs**: 579 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 149550
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 532 | 216 | 0 | 0 | 1814 |
-| last60d | 2026-10-23 | 3 | 1195 | 289 | 0 | 0 | 3814 |
-| 90d | 2026-09-23 | 7 | 1885 | 344 | 0 | 0 | 5673 |
-| last180d | 2026-06-25 | 15 | 3544 | 429 | 0 | 0 | 9842 |
-| 360d | 2025-12-27 | 33 | 4172 | 463 | 0 | 0 | 16696 |
-| last720d | 2025-01-01 | 67 | 4211 | 493 | 0 | 0 | 28417 |
+| 30d | 2026-11-23 | 3 | 526 | 218 | 0 | 0 | 1940 |
+| last60d | 2026-10-24 | 4 | 1219 | 292 | 0 | 0 | 3940 |
+| 90d | 2026-09-24 | 7 | 1888 | 345 | 0 | 0 | 5799 |
+| last180d | 2026-06-26 | 15 | 3556 | 432 | 0 | 0 | 9968 |
+| 360d | 2025-12-28 | 34 | 4197 | 466 | 0 | 0 | 16822 |
+| last720d | 2025-01-02 | 68 | 4236 | 496 | 0 | 0 | 28507 |
 
 ## Release assets
 
@@ -97,22 +97,6 @@ Lowest-scoring checks:
 | [kotlin-native-prebuilt-windows-x86_64-2.5.0.zip.sha256](https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-windows-x86_64-2.5.0.zip.sha256) | 64 B | `native/win/x64` |
 | [maven-2.5.0-sha256.txt](https://github.com/JetBrains/kotlin/releases/download/v2.5.0/maven-2.5.0-sha256.txt) | 131.5 KiB | `other` |
 
-## Distribution status
-
-Reported by **61** distros on [repology.org](https://repology.org/project/kotlin). **10** are ✅ on the latest upstream release, **48** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.3.61` | ⚠️ outdated |
-| Debian 14 | `1.3.41` | ⚠️ outdated |
-| Debian 13 | `1.3.31` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.3.31` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.3.31` | ⚠️ outdated |
-| Arch | `2.4.21` | ⚠️ outdated |
-| Homebrew | `2.5.0` | ✅ latest |
-| Nix unstable | `2.5.0` | ✅ latest |
-| Void | `2.1.10` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for kotlin lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kotlin` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -122,4 +106,4 @@ Install metadata for kotlin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:07:13Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:23:58Z._
