@@ -14,13 +14,13 @@ x install kotlin
 
 ## Code insight
 
-Total: **3,606,531** lines of code across **79984** files in the top 5 languages.
+Total: **3,610,309** lines of code across **80000** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Kotlin | 2,788,646 | 567,699 | 614,205 | 74227 |
-| Java | 517,372 | 74,637 | 98,171 | 4520 |
-| Json | 81,150 | 0 | 0 | 198 |
+| Kotlin | 2,790,518 | 567,955 | 614,450 | 74243 |
+| Java | 517,412 | 74,637 | 98,179 | 4520 |
+| Json | 83,016 | 0 | 0 | 198 |
 | Swift | 63,153 | 1,175 | 3,945 | 436 |
 | CHeader | 34,775 | 28,127 | 12,052 | 603 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.5.20-Beta1` (2026-12-02)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 27
 
 ## Popularity
 
-- **Stars**: 53,701 · **Forks**: 6,534 · **Open issues**: 0 · **Contributors**: 886
+- **Stars**: 53,706 · **Forks**: 6,538 · **Open issues**: 0 · **Contributors**: 886
 
 ## Totals (cumulative)
 
-- **Releases**: 311 · **Merged PRs**: 6329 · **Open PRs**: 578 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 149634
+- **Releases**: 311 · **Merged PRs**: 6332 · **Open PRs**: 583 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 149652
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 525 | 214 | 0 | 0 | 2053 |
-| last60d | 2026-10-25 | 4 | 1245 | 291 | 0 | 0 | 4053 |
-| 90d | 2026-09-25 | 7 | 1894 | 342 | 0 | 0 | 5922 |
-| last180d | 2026-06-27 | 15 | 3580 | 430 | 0 | 0 | 10091 |
-| 360d | 2025-12-29 | 34 | 4224 | 465 | 0 | 0 | 16945 |
-| last720d | 2025-01-03 | 68 | 4263 | 495 | 0 | 0 | 28574 |
+| 30d | 2026-11-27 | 2 | 446 | 204 | 0 | 0 | 1474 |
+| last60d | 2026-10-28 | 4 | 1142 | 288 | 0 | 0 | 3635 |
+| 90d | 2026-09-28 | 7 | 1871 | 343 | 0 | 0 | 5491 |
+| last180d | 2026-06-30 | 15 | 3556 | 435 | 0 | 0 | 9785 |
+| 360d | 2026-01-01 | 34 | 4227 | 471 | 0 | 0 | 16859 |
+| last720d | 2025-01-06 | 68 | 4266 | 501 | 0 | 0 | 28356 |
 
 ## Release assets
 
@@ -106,4 +106,4 @@ Install metadata for kotlin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:29:21Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T04:56:41Z._
