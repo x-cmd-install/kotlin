@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 53,706 · **Forks**: 6,538 · **Open issues**: 0 · **Contributors**: 886
+- **Stars**: 53,711 · **Forks**: 6,538 · **Open issues**: 0 · **Contributors**: 886
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 2 | 446 | 204 | 0 | 0 | 1474 |
-| last60d | 2026-10-28 | 4 | 1142 | 288 | 0 | 0 | 3635 |
-| 90d | 2026-09-28 | 7 | 1871 | 343 | 0 | 0 | 5491 |
-| last180d | 2026-06-30 | 15 | 3556 | 435 | 0 | 0 | 9785 |
-| 360d | 2026-01-01 | 34 | 4227 | 471 | 0 | 0 | 16859 |
-| last720d | 2025-01-06 | 68 | 4266 | 501 | 0 | 0 | 28356 |
+| 30d | 2026-11-28 | 2 | 446 | 203 | 0 | 0 | 1474 |
+| last60d | 2026-10-29 | 4 | 1109 | 283 | 0 | 0 | 3635 |
+| 90d | 2026-09-29 | 7 | 1829 | 339 | 0 | 0 | 5491 |
+| last180d | 2026-07-01 | 15 | 3541 | 435 | 0 | 0 | 9785 |
+| 360d | 2026-01-02 | 34 | 4227 | 471 | 0 | 0 | 16859 |
+| last720d | 2025-01-07 | 68 | 4266 | 501 | 0 | 0 | 28338 |
 
 ## Release assets
 
@@ -106,4 +106,4 @@ Install metadata for kotlin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T04:56:41Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T05:24:17Z._
