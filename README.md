@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 53,710 · **Forks**: 6,538 · **Open issues**: 0 · **Contributors**: 886
+- **Stars**: 53,712 · **Forks**: 6,536 · **Open issues**: 0 · **Contributors**: 885
 
 ## Totals (cumulative)
 
-- **Releases**: 311 · **Merged PRs**: 6342 · **Open PRs**: 590 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 149706
+- **Releases**: 311 · **Merged PRs**: 6342 · **Open PRs**: 593 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 149706
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 418 | 209 | 0 | 0 | 1558 |
-| last60d | 2026-10-31 | 4 | 1091 | 291 | 0 | 0 | 3719 |
-| 90d | 2026-10-01 | 6 | 1761 | 349 | 0 | 0 | 5575 |
-| last180d | 2026-07-03 | 15 | 3517 | 445 | 0 | 0 | 9870 |
-| 360d | 2026-01-04 | 34 | 4237 | 478 | 0 | 0 | 16944 |
-| last720d | 2025-01-09 | 68 | 4276 | 508 | 0 | 0 | 28271 |
+| 30d | 2026-12-01 | 2 | 393 | 204 | 0 | 0 | 1558 |
+| last60d | 2026-11-01 | 4 | 1091 | 295 | 0 | 0 | 3719 |
+| 90d | 2026-10-02 | 6 | 1733 | 351 | 0 | 0 | 5575 |
+| last180d | 2026-07-04 | 15 | 3517 | 449 | 0 | 0 | 9870 |
+| 360d | 2026-01-05 | 34 | 4237 | 481 | 0 | 0 | 16944 |
+| last720d | 2025-01-10 | 67 | 4276 | 511 | 0 | 0 | 28239 |
 
 ## Release assets
 
@@ -97,6 +97,22 @@ Lowest-scoring checks:
 | [kotlin-native-prebuilt-windows-x86_64-2.5.0.zip.sha256](https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-windows-x86_64-2.5.0.zip.sha256) | 64 B | `native/win/x64` |
 | [maven-2.5.0-sha256.txt](https://github.com/JetBrains/kotlin/releases/download/v2.5.0/maven-2.5.0-sha256.txt) | 131.5 KiB | `other` |
 
+## Distribution status
+
+Reported by **60** distros on [repology.org](https://repology.org/project/kotlin). **10** are ✅ on the latest upstream release, **47** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.3.72` | ⚠️ outdated |
+| Debian 14 | `1.3.61` | ⚠️ outdated |
+| Debian 13 | `1.3.31` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.3.31` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.3.31` | ⚠️ outdated |
+| Arch | `2.4.21` | ⚠️ outdated |
+| Homebrew | `2.5.0` | ✅ latest |
+| Nix unstable | `2.5.0` | ✅ latest |
+| Void | `2.1.10` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for kotlin lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kotlin` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -106,4 +122,4 @@ Install metadata for kotlin lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:36:22Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:40:49Z._

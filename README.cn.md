@@ -48,22 +48,22 @@ x install kotlin
 
 ## 流行度
 
-- **Star**: 53,710 · **Fork**: 6,538 · **开放 issue**: 0 · **贡献者**: 886
+- **Star**: 53,712 · **Fork**: 6,536 · **开放 issue**: 0 · **贡献者**: 885
 
 ## 累计统计
 
-- **发布数**: 311 · **已合并 PR**: 6342 · **开放 PR**: 590 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 149706
+- **发布数**: 311 · **已合并 PR**: 6342 · **开放 PR**: 593 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 149706
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 418 | 209 | 0 | 0 | 1558 |
-| last60d | 2026-10-31 | 4 | 1091 | 291 | 0 | 0 | 3719 |
-| 90d | 2026-10-01 | 6 | 1761 | 349 | 0 | 0 | 5575 |
-| last180d | 2026-07-03 | 15 | 3517 | 445 | 0 | 0 | 9870 |
-| 360d | 2026-01-04 | 34 | 4237 | 478 | 0 | 0 | 16944 |
-| last720d | 2025-01-09 | 68 | 4276 | 508 | 0 | 0 | 28271 |
+| 30d | 2026-12-01 | 2 | 393 | 204 | 0 | 0 | 1558 |
+| last60d | 2026-11-01 | 4 | 1091 | 295 | 0 | 0 | 3719 |
+| 90d | 2026-10-02 | 6 | 1733 | 351 | 0 | 0 | 5575 |
+| last180d | 2026-07-04 | 15 | 3517 | 449 | 0 | 0 | 9870 |
+| 360d | 2026-01-05 | 34 | 4237 | 481 | 0 | 0 | 16944 |
+| last720d | 2025-01-10 | 67 | 4276 | 511 | 0 | 0 | 28239 |
 
 ## Release 资产
 
@@ -97,6 +97,22 @@ x install kotlin
 | [kotlin-native-prebuilt-windows-x86_64-2.5.0.zip.sha256](https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-native-prebuilt-windows-x86_64-2.5.0.zip.sha256) | 64 B | `native/win/x64` |
 | [maven-2.5.0-sha256.txt](https://github.com/JetBrains/kotlin/releases/download/v2.5.0/maven-2.5.0-sha256.txt) | 131.5 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kotlin) 上共有 **60** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**47** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.3.72` | ⚠️ outdated |
+| Debian 14 | `1.3.61` | ⚠️ outdated |
+| Debian 13 | `1.3.31` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.3.31` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.3.31` | ⚠️ outdated |
+| Arch | `2.4.21` | ⚠️ outdated |
+| Homebrew | `2.5.0` | ✅ latest |
+| Nix unstable | `2.5.0` | ✅ latest |
+| Void | `2.1.10` | ⚠️ outdated |
+
 ## 改进这些数据
 
 kotlin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kotlin` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -106,4 +122,4 @@ kotlin 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T05:36:24Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T05:40:50Z._
